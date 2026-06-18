@@ -1,0 +1,17 @@
+# Git
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.venv/
+
+# Extracted data (large JSON files)
+extracted/
+
+# Python venv
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
